@@ -1,0 +1,12 @@
+a.ns.hackerone.com
+api.hackerone.com
+b.ns.hackerone.com
+docs.hackerone.com
+gslink.hackerone.com
+mta-sts.ave-mail.hackerone.com
+mta-sts.forwarding.hackerone.com
+mta-sts.hackerone.com
+mta-sts.managed.hackerone.com
+support.hackerone.com
+url824.advocacy.hackerone.com
+www.hackerone.com
