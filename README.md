@@ -24,20 +24,21 @@ BP-Recon requires the following tools to be installed and in your PATH:
 git clone https://github.com/LeO-starops/BP-Recon.git
 cd BP-Recon
 go build -o BP-Recon .
-
-##Usage
+```
+## Usage
 ```bash
 ./BP-Recon <target-domain>
-
-##Example
+```
+## Example
 ```bash
 ./BP-Recon hackerone.com
+```
+## Output
+```bash
+*Displays clean results and noise directly in the terminal.
+*Saves a full report to <target-domain>.txt.
+*Prompts for confirmation (Y/N) if a report for that domain already exists.
+```
 
-##Output
-Displays clean results and noise directly in the terminal.
-
-Saves a full report to <target-domain>.txt.
-
-Prompts for confirmation (Y/N) if a report for that domain already exists.
 
 
